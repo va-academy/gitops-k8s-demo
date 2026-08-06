@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: nginx:stable
+          image: vaacademy/jenkins-gitops-demo:3
           ports:
             - containerPort: 80
