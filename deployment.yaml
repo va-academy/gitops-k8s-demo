@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: vaacademy/devsecops-demo-app:42
+          image: nginx:latest
           ports:
             - containerPort: 80
