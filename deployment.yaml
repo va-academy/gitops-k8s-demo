@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: image: nginx:this-image-does-not-exist
+          image: nginx:latest
           ports:
             - containerPort: 80
